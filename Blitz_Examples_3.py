@@ -29,11 +29,13 @@ users = [{"id": 1, "name": "Anna"},
 print(find_user(users, 2))
 
 # 1. Какой результат ожидаешь при вызове find_user(users, 2)? Запусти код и
-# сравни.
+# сравни. -
 # 2. Сколько пользователей функция успевает проверить? Найди причину и исправь
-# код.
+# код. - How to understand this?
 # 3. Напиши assert для первого и второго пользователей, отсутствующего ID и
-# пустого списка.
+# пустого списка. What means here пустого списка? assert find_user([]) == [] doesn't work
+# Why we don't declare a variable eg user_found = [] ?
+# Why return None sgoud stay on the level for ?
 
 
 # 02. Количество заказов по статусам
